@@ -5,48 +5,48 @@
 
 // a. Write a program to print the average of 3 numbers.
 
-// int main()
-// {
-// float a,b,c;
-// printf("enter the numbers\n :");
-// scanf("%f", & a);
-// printf("enter the numbers\n :");
-// scanf("%f", & b);
-// printf("enter the numbers\n :");
-// scanf("%f", & c);
+int main()
+{
+float a,b,c;
+printf("enter the numbers\n :");
+scanf("%f", & a);
+printf("enter the numbers\n :");
+scanf("%f", & b);
+printf("enter the numbers\n :");
+scanf("%f", & c);
 
-// printf("average of all numbers: %f ",  a+b+c /3);
-// return 0;
+printf("average of all numbers: %f ",  a+b+c /3);
+return 0;
 
 
-// }
+}
 
 // b. Write a program to check if given character is digit
 // or not.
 
-// int main()
+int main()
 
 
-// {
-//  char ch;
+{
+ char ch;
 
-//  printf("enter the ch : ");
-//     scanf("%c", &ch);
+ printf("enter the ch : ");
+    scanf("%c", &ch);
 
-//     // it shows the only charcter value of their first number
+    // it shows the only charcter value of their first number
 
-//  if(ch >= '0' && ch<= '9'){
-//     printf("charcter is a digit");
-//  }
-//     else
-//         {
-//             printf("charcter is not a digit");
-//         }
+ if(ch >= '0' && ch<= '9'){
+    printf("charcter is a digit");
+ }
+    else
+        {
+            printf("charcter is not a digit");
+        }
     
  
 
-//     return 0;
-// }
+    return 0;
+}
 
 
 // c. Write a program to print the smallest number of two.
