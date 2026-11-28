@@ -15,17 +15,17 @@
 //     return 0;
 // }
 
-// int main() {
+int main() {
 
-//  float radius;
+ float radius;
 
-// //  printf("enter a num: ");
-//  scanf("%f", & radius);
-//  printf("enter the circle value: %f ", 3.1414 * radius);
+ printf("enter a num: ");
+ scanf("%f", & radius);
+ printf("enter the circle value: %f ", 3.1414 * radius);
    
 
-//     return 0;
-// }
+    return 0;
+}
 
 // this is use for condition are statement in c language ;
 
